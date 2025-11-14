@@ -1,0 +1,183 @@
+/* Custom styles for New Initiatives Team Website */
+
+/* Logo Styles */
+.navbar-logo {
+    height: 45px;
+    width: auto;
+    max-width: 150px;
+    object-fit: contain;
+    display: block;
+}
+
+.navbar-brand {
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+}
+
+@media screen and (max-width: 991px) {
+    .navbar-logo {
+        height: 40px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .navbar-logo {
+        height: 35px;
+    }
+}
+
+/* Linear Project Layout */
+.projects-linear {
+    background: var(--white-color);
+    border-radius: var(--border-radius-medium);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.projects-linear:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.projects-linear .projects-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    min-height: 280px;
+}
+
+.projects-linear .projects-info {
+    padding: 2rem;
+}
+
+.projects-linear .projects-title {
+    color: var(--dark-color);
+    font-size: var(--h4-font-size);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: 1rem;
+}
+
+.projects-linear .badge {
+    padding: 0.5rem 1rem;
+    font-size: 14px;
+    font-weight: var(--font-weight-medium);
+    border-radius: var(--border-radius-small);
+}
+
+.projects-linear .badge.bg-secondary {
+    background-color: #6c757d !important;
+}
+
+.projects-linear .badge.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.project-links .btn {
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Team Section Styles */
+.team {
+    background: var(--section-bg-color);
+}
+
+.team-thumb {
+    background: var(--white-color);
+    border-radius: var(--border-radius-medium);
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.team-thumb:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.team-image-wrap {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--border-radius-medium);
+    margin-bottom: 1.5rem;
+}
+
+.team-image {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: var(--border-radius-medium);
+    transition: transform 0.3s ease;
+}
+
+.team-thumb:hover .team-image {
+    transform: scale(1.05);
+}
+
+.team-info {
+    text-align: center;
+}
+
+.team-info h4 {
+    color: var(--dark-color);
+    font-size: var(--h5-font-size);
+    font-weight: var(--font-weight-bold);
+}
+
+.team-role {
+    color: var(--primary-color);
+    font-size: 16px;
+    font-weight: var(--font-weight-medium);
+}
+
+.team-description {
+    color: var(--p-color);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 991px) {
+    .projects-linear .projects-image {
+        min-height: 220px;
+    }
+    
+    .team-image {
+        height: 240px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .projects-linear .row {
+        flex-direction: column;
+    }
+    
+    .projects-linear .projects-image {
+        min-height: 200px;
+    }
+    
+    .team-image {
+        height: 200px;
+    }
+}
+
+/* Enhanced badge styles */
+.badge {
+    display: inline-block;
+    padding: 0.35em 0.65em;
+    font-size: 0.75em;
+    font-weight: 700;
+    line-height: 1;
+    color: #fff;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    border-radius: 0.25rem;
+}
+
+.gap-2 {
+    gap: 0.5rem !important;
+}
